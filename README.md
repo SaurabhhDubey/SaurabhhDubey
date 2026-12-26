@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Saurabh Dubey</h1>
-<h3 align="center">A passionate full Stack developer</h3>
+<h3 align="center">A passionate full Stack & AI Engineer</h3>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saurabhhdubey" alt="saurabhhdubey" /></a> </p>
 
